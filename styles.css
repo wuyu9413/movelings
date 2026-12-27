@@ -82,6 +82,13 @@ li { margin-bottom: .55rem; }
 .contents a { padding-block: .15rem; }
 .site-footer { border-top: 1px solid var(--line); padding-block: 1.5rem 2rem; }
 .site-footer p { margin: .75rem 0 0; }
+main > h2 { margin-top: 2.5rem; }
+.press-wide, .press-pair figure { margin: 0 0 1.5rem; }
+.press-wide img, .press-pair img, .press-pair video { border-radius: 1rem; }
+.press-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem; align-items: end; }
+.press-pair img, .press-pair video { display: block; width: auto; height: auto; max-width: 100%; max-height: 32rem; }
+figcaption { padding-top: .5rem; color: var(--muted); font-size: .95rem; }
+figcaption a { display: block; }
 
 @media (max-width: 36rem) {
   .wrap { width: calc(100% - 2rem); }
